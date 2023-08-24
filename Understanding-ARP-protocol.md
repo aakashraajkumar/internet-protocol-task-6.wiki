@@ -39,8 +39,18 @@ this upper layer protocol is corresponds to the network layer.
 
 **a.What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP request message?**
 
+![arp3a](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/b3c61204-9943-48e4-9981-b8b76a337b48)
 
+**b.Give the hexadecimal value for the two-byte Ethernet Frame type field.**
 
+![arp3b](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/cb614482-9da5-4d37-9929-fa377f2d5455)
 
+**c.How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?**
+
+![arp3c](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/c07dad02-8d83-4377-ae82-9fa7d3787856)
+
+**d.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?**
+
+![arp3d](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/3de2eedd-6e8c-47d4-878a-b0678da4b0e5)
 
 
