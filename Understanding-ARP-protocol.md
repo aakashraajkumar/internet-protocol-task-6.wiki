@@ -66,11 +66,7 @@ this upper layer protocol is corresponds to the network layer.
 **a.How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?**
 
 ![arp4a](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/fa47c2e7-695f-44c7-a017-2348c69e1501)
-
-**b.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?**
-
-![arp4b](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/dd5dd734-adcd-421a-ae7d-be12e786e4df)
-
+*b.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?**[arp4b](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/dd5dd734-adcd-421a-ae7d-be12e786e4df)
 **c.Where in the ARP message does the “answer” to the earlier ARP request appear –the IP address of the machine having the Ethernet address whose corresponding IP address is being queried?**
 
 ![arp4c](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/bba125ca-8611-47e5-856a-0f36ca8e66f4)
@@ -78,6 +74,16 @@ this upper layer protocol is corresponds to the network layer.
 **d.What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP reply message?**
 
 ![arp4d](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/c7ee0cc7-1281-4be6-8990-c61a284c758f)
+
+**e.There is yet another computer on this network, as indicated by packet 6 –another ARP request. Why is there no ARP reply (sent in response to the ARP request in packet 6) in the packet trace?**
+
+![arp4e](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/5db2998c-533e-4854-b112-ad368fb46d1b)
+
+
+
+From the above screenshot since our Ip address 192.168.1.105 and arp reply for the packet number 6 is will be sent to 192.168.1.104. So there is no reply from these packet to our system.
+
+ 
 
 
 
