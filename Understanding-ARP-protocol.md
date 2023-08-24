@@ -53,5 +53,31 @@ this upper layer protocol is corresponds to the network layer.
 
 ![arp3d](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/3de2eedd-6e8c-47d4-878a-b0678da4b0e5)
 
+**e.Does the ARP message contain the IP address of the sender?**
+
+![arp3e](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/9eb5a6a6-5e86-43fb-ae5a-d27c5e6f16f5)
+
+**f.Where in the ARP request does the “question” appear –the Ethernet address of the machine whose corresponding IP address is being queried?**
+
+![arp3f](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/3f1339dc-e53f-474e-9cb9-077e170204d3)
+
+**4.Answer the following questions based on the contents of the ARP Reply packets.**
+
+**a.How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?**
+
+![arp4a](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/fa47c2e7-695f-44c7-a017-2348c69e1501)
+
+**b.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?**
+
+![arp4b](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/dd5dd734-adcd-421a-ae7d-be12e786e4df)
+
+**c.Where in the ARP message does the “answer” to the earlier ARP request appear –the IP address of the machine having the Ethernet address whose corresponding IP address is being queried?**
+
+![arp4c](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/bba125ca-8611-47e5-856a-0f36ca8e66f4)
+
+**d.What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP reply message?**
+
+![arp4d](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/c7ee0cc7-1281-4be6-8990-c61a284c758f)
+
 
 
