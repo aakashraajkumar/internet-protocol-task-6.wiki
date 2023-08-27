@@ -17,7 +17,7 @@ Use the provided pcap file (Arp) to answer the following questions.
 The upper layer corresponds to the IP layer as per the type field.
 ![arp1c](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/e709a261-914d-4672-a305-cbf4beec965c)
 
-**2.Answer the following questions based on the contents of theEthernet frame containing the first byte of the HTTP response message.a.What is the value of the Ethernet source address?2.Answer the following questions based on the contents of theEthernet frame containing the first byte of the HTTP response message.**
+**2.Answer the following questions based on the contents of theEthernet frame containing the first byte of the HTTP response message.**
 
 **a.What is the value of the Ethernet source address?**
 
@@ -25,7 +25,7 @@ The upper layer corresponds to the IP layer as per the type field.
 
 **b.What is the destination address in the Ethernet frame? Is this the Ethernet address of your computer?**
 
-yes this is the ethernet address of my computer.
+yes, this is the ethernet address of my computer.
 
 ![arp2b](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/0826eb30-0034-4f80-ab54-f48a1868afc0)
 
@@ -66,7 +66,11 @@ this upper layer protocol is corresponds to the network layer.
 **a.How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?**
 
 ![arp4a](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/fa47c2e7-695f-44c7-a017-2348c69e1501)
-*b.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?**[arp4b](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/dd5dd734-adcd-421a-ae7d-be12e786e4df)
+
+**b.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?**
+
+![arp4b](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/dd5dd734-adcd-421a-ae7d-be12e786e4df)
+
 **c.Where in the ARP message does the “answer” to the earlier ARP request appear –the IP address of the machine having the Ethernet address whose corresponding IP address is being queried?**
 
 ![arp4c](https://github.com/aakashraajkumar/internet-protocol-task-6/assets/73184652/bba125ca-8611-47e5-856a-0f36ca8e66f4)
